@@ -1,0 +1,12 @@
+# godot 4+ trash
+.godot/
+
+# C# / mono trash
+.mono/
+data_*/
+mono_crash.*.json
+
+# system trash and other
+*.translation
+.DS_Store
+Thumbs.db
